@@ -36,4 +36,9 @@ now u can run the commands
 
 
 
+
+
 to run the tensorboard make sure to change the name of the folder
+https://annproject-dwweqbocpb9wbnjs4zmgzj.streamlit.app/
+
+this is deployed
